@@ -14,10 +14,18 @@
 
 I am a software engineer focused on building practical, reliable applications across full-stack development and mobile platforms. I enjoy turning ideas into maintainable software and continuously improving my skills through hands-on projects.
 
-- 🔭 Currently working on full-stack and mobile development
-- 🌱 Exploring modern web technologies and backend architectures
-- 💻 Interested in React, Node.js, Java, C#, Flutter and Python
-- 🤝 Open to learning, collaboration and engineering opportunities
+- 🔭 Building full-stack applications and Android/mobile experiences
+- 🌱 Deepening my knowledge of backend architectures, APIs and machine learning
+- 💻 Working across Java, JavaScript/TypeScript, Python, C#, Kotlin and Dart
+- 🤝 Open to software engineering, backend, full-stack and mobile opportunities
+- 🤝 Interested in learning, collaboration and real-world engineering projects
+
+## What I Build
+
+- Full-stack and server-side applications with React, Node.js, Spring, Django and ASP.NET
+- Android and cross-platform mobile apps with Java, Kotlin, Flutter and React Native
+- Data and AI projects covering machine learning, NLP and data visualization
+- Authentication flows, REST APIs, database-backed systems and data structures
 
 ## Tech Stack
 
@@ -38,6 +46,8 @@ I am a software engineer focused on building practical, reliable applications ac
 | [JWT Java Tokenization](https://github.com/bilgehankiso/jwt_java_tokenization) | Java | JWT-based authentication and tokenization project |
 | [React Project](https://github.com/bilgehankiso/react-project) | React / JavaScript | Frontend application built with React |
 | [Node.js](https://github.com/bilgehankiso/node-js) | Node.js / JavaScript | Backend and server-side JavaScript studies |
+| [Full-Stack Capstone](https://github.com/bilgehankiso/xrwvm-fullstack_developer_capstone) | HTML / JavaScript | Full-stack developer capstone application |
+| [NLP Project](https://github.com/bilgehankiso/Natural-Language-Processing) | Python / Jupyter | Natural language processing experiments |
 
 ## GitHub Overview
 
