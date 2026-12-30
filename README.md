@@ -18,7 +18,7 @@ I am a software engineer focused on building practical, reliable applications ac
 - 🌱 Deepening my knowledge of backend architectures, APIs and machine learning
 - 💻 Working across Java, JavaScript/TypeScript, Python, C#, Kotlin and Dart
 - 🤝 Open to software engineering, backend, full-stack and mobile opportunities
-- 🤝 Interested in learning, collaboration and real-world engineering projects
+- 🚀 Focused on learning, collaboration and real-world engineering projects
 
 ## What I Build
 
